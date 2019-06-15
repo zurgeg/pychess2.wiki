@@ -7,4 +7,5 @@ Binaries are found in `dist`
 Setups are found in `dist`
 <br>
 Current version 0.0.1.1
-Current wiki version: 0.3
+<br>
+Current wiki version: 0.4
