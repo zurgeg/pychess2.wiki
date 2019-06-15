@@ -1,6 +1,6 @@
 
 Welcome to the pychess2 wiki!
-Source code is found in `src/onlinechess.py``.
+Source code is found in `src/onlinechess.py`.
 <br>
 Binaries are found in `dist`
 <br>
