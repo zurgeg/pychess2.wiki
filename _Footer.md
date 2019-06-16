@@ -1,1 +1,1 @@
-_This system is under the GNU General Public License_
+_This code is under the GNU General Public License_
