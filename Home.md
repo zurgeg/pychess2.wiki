@@ -6,6 +6,10 @@ Binaries are found in `dist`
 <br>
 Setups are found in `dist`
 <br>
-Current version 0.0.1.1
+Current version 1.0.1.1
 <br>
-Current wiki version: 0.4
+Current wiki version: 0.7
+<br>
+<h1>Changes</h1>
+Added 2 player mode
+
