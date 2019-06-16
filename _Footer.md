@@ -1,0 +1,1 @@
+_This system is under the GNU General Public License_
